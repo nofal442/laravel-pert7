@@ -20,3 +20,5 @@ Route::post('/genres', [GenreController::class, 'store']);
 // Author
 Route::get('/authors', [AuthorController::class, 'index']);
 Route::post('/authors', [AuthorController::class, 'store']);
+Route::apiResource('genres', GenreController::class);
+Route::apiResource('authors', AuthorController::class);
