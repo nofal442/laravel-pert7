@@ -17,6 +17,8 @@ class AuthorSeeder extends Seeder
             ['name' => 'George Orwell', 'biography' => 'Penulis 1984 dan Animal Farm'],
             ['name' => 'Agatha Christie', 'biography' => 'Ratu misteri'],
             ['name' => 'Stephen King', 'biography' => 'Master horror'],
+            ['name' => 'Jane Austen','biography' => 'Penulis Pride and Prejudice'],
+
         ]);
     }
 }
